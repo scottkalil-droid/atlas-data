@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-04-25T08:00:00Z",
+  "user": "Scott Kalil",
+  "context": "Test feed — first commit",
+  "top_priorities": [
+    {"n": 1, "customer": "WM", "task": "First test priority from GitHub", "score": 99, "tags": ["test", "WM"]}
+  ],
+  "metrics": {"total": 1, "today_this_week": 1, "this_week": 1, "later": 0},
+  "by_customer": [{"name": "WM", "count": 1, "highlight": true}],
+  "calendar_today": [],
+  "calendar_allday": [],
+  "open_loops": [],
+  "risks": [],
+  "wins": []
+}
