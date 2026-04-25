@@ -3,7 +3,7 @@
   "user": "Scott Kalil",
   "context": "Test feed — first commit",
   "top_priorities": [
-    {"n": 1, "customer": "WM", "task": "First test priority from GitHub", "score": 99, "tags": ["test", "WM"]}
+    {"n": 1, "customer": "WM", "task": "UPDATED — IT WORKS", "score": 99, "tags": ["test", "WM"]}
   ],
   "metrics": {"total": 1, "today_this_week": 1, "this_week": 1, "later": 0},
   "by_customer": [{"name": "WM", "count": 1, "highlight": true}],
